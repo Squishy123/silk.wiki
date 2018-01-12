@@ -1,5 +1,5 @@
 #Getting Started
 
-To get started download the [distribution file](https://raw.githubusercontent.com/Squishy123/webfoot/master/dist/webfoot-1.0.js) and place it in your project directory.  
+To get started download the [distribution file](https://squishy123.github.io/silk/js/silk.min.js) and place it in your project directory.  
 Add the script to your webpage:
-> <script type="text/javascript" src="webfoot-1.0.js"></script>
+> <script type="text/javascript" src="silk.min.js"></script>

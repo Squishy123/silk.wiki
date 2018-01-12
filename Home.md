@@ -1,5 +1,5 @@
-# Welcome to the webfoot wiki! 
+# Welcome to the silk wiki!
 > @author Christian Wang
 @version 1.0
 
-Webfoot is an engine that adds a layer of interactivity to webpages. 
+Silk is an engine that adds a layer of interactivity to webpages. 
